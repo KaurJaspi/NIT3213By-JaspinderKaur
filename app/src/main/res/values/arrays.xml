@@ -1,0 +1,7 @@
+<resources>
+    <string-array name="campuses">
+        <item>Footscray</item>
+        <item>Sydney</item>
+        <item>Brisbane</item>
+    </string-array>
+</resources>
